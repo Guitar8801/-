@@ -11,4 +11,7 @@ sources:
       description: ลูกค้า (30 แถว ในจำนวนที่มีแถวซ้ำ 1 แถว ลูกค้าจริงมี 29 ราย)
     - name: employees
     - name: shippers
+    - name: products
+    - name: orders
+
     
