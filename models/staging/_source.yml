@@ -13,5 +13,10 @@ sources:
     - name: shippers
     - name: products
     - name: orders
+    - name: order_details
+    - name: legacy_order_details
+    - name: legacy_orders
+    
+                         
 
     
