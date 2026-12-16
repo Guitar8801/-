@@ -49,3 +49,4 @@ join {{ ref('dim_product') }} dp
     on od.product_id = dp.product_id
 left join {{ ref('dim_shipper') }} ds
     on o.shipper_id = ds.shipper_id
+where od.quantity > 0
